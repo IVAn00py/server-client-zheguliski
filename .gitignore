@@ -1,0 +1,12 @@
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.db
+packages/
